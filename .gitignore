@@ -1,0 +1,21 @@
+# Weights are too big for git: upload them (Google Drive / Hugging Face) and put the link in README.
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Original HEIC phone photos (kept for the defense, too big for git)
+originals/
+
+# Course document, not part of the project
+REQUIREMENTS.md
+
+# Kaggle training data: not ours to redistribute, rebuilt by the notebook
+data/train/
+data/val/
+
+# Local Python environment
+.venv/
+
+# Report and slides are submitted on Teams
+submission/
