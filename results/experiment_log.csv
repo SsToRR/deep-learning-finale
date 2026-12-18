@@ -1,0 +1,9 @@
+run,model,augment,seed,lr,epochs,best_epoch,val_loss,val_macro_f1,status
+scratch_aug1_seed0,scratch,True,0,0.001,15,13,1.3484,0.3865,ok
+scratch_aug1_seed1,scratch,True,1,0.001,15,15,1.377,0.3976,ok
+scratch_aug1_seed2,scratch,True,2,0.001,15,14,1.3427,0.364,ok
+finetune_aug1_seed0,finetune,True,0,0.0001,15,7,0.0756,0.9825,ok
+finetune_aug1_seed1,finetune,True,1,0.0001,15,9,0.0559,0.98,ok
+finetune_aug1_seed2,finetune,True,2,0.0001,15,12,0.0735,0.9824,ok
+frozen_aug1_seed0,frozen,True,0,0.001,15,10,0.1996,0.9474,ok
+finetune_aug0_seed0,finetune,False,0,0.0001,15,11,0.0549,0.9775,ok

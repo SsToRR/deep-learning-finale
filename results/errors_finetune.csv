@@ -1,0 +1,29 @@
+path,true,pred,confidence,cause,note
+data/test/cup/IMG_6347.jpg,cup,fork,0.5224569439888,hand-held,object held in hand against a wall; training photos show objects lying on a surface
+data/test/cup/IMG_6348.jpg,cup,knife,0.7146105766296387,hand-held,object held in hand against a wall; training photos show objects lying on a surface
+data/test/cup/IMG_6352.jpg,cup,fork,0.8331046104431152,hand-held,object held in hand against a wall; training photos show objects lying on a surface
+data/test/fork/IMG_6385.jpg,fork,knife,0.8975479602813721,background,fork lying on a waffle maker: cluttered metal background
+data/test/fork/IMG_6386.jpg,fork,knife,0.9898303151130676,background,fork lying on a waffle maker: cluttered metal background
+data/test/fork/IMG_6387.jpg,fork,knife,0.9677618145942688,background,fork lying on a waffle maker: cluttered metal background
+data/test/fork/IMG_6388.jpg,fork,knife,0.91947603225708,background,fork lying on a waffle maker: cluttered metal background
+data/test/knife/IMG_6446.jpg,knife,fork,0.5320521593093872,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6416.jpg,plate,spoon,0.384279191493988,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6417.jpg,plate,knife,0.7861112952232361,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6418.jpg,plate,knife,0.9665725827217102,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6419.jpg,plate,knife,0.4611931443214416,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6422.jpg,plate,fork,0.9720046520233154,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6423.jpg,plate,cup,0.6847427487373352,look-alike class,plate seen from the side and below looks like a cup
+data/test/plate/IMG_6424.jpg,plate,fork,0.6420648694038391,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6425.jpg,plate,fork,0.9580567479133606,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6426.jpg,plate,cup,0.9260851740837096,look-alike class,plate seen from the side and below looks like a cup
+data/test/plate/IMG_6428.jpg,plate,knife,0.9715483784675598,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6429.jpg,plate,knife,0.5767353177070618,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6430.jpg,plate,knife,0.9597487449645996,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6431.jpg,plate,knife,0.9859461188316344,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/plate/IMG_6432.jpg,plate,spoon,0.5188477039337158,hand-held,object held in hand against a wall; training photos show objects lying on a surface
+data/test/spoon/IMG_6393.jpg,spoon,fork,0.6237177848815918,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/spoon/IMG_6394.jpg,spoon,knife,0.6161769032478333,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/spoon/IMG_6396.jpg,spoon,fork,0.4264025092124939,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/spoon/IMG_6397.jpg,spoon,fork,0.8576374650001526,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/spoon/IMG_6403.jpg,spoon,fork,0.3741699755191803,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
+data/test/spoon/IMG_6404.jpg,spoon,knife,0.8053311705589294,angle,seen edge-on or from the side: the plate/spoon/knife shape is hidden
