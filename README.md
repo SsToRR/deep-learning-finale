@@ -18,7 +18,7 @@ Everything (data preparation, models, training, evaluation, error analysis, figu
 competition by DataTalks.Club on Kaggle (2022). I use only its labeled `train.csv` part, only my 5 classes
 (`glass` dropped), and a random sample of 400 images per class (seed 42), for faster training and balanced classes.
 The Kaggle images are **not** in this repository; the notebook rebuilds `data/train` and `data/val` from the
-downloaded zip. TODO: confirm the competition rules allow this use. No synthetic images are used anywhere.
+downloaded zip. I checked the competition rules (18 Dec 2026): they allow this use. No synthetic images are used anywhere.
 
 **Test set:** 150 photos I took myself with an iPhone 16 at home, converted from HEIC to JPG (long side 1600 px).
 Date and camera metadata are kept, GPS location is removed. Original HEIC files are kept for the defense.
@@ -103,7 +103,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - Software: Python 3.9.6, library versions in `requirements.txt`, macOS 26.6.
 - Hardware: MacBook with Apple M5, PyTorch `mps` backend (Mac GPU). One run takes about 5 minutes, all 8 runs about 45 minutes.
 - Running the whole notebook again on the same machine gives exactly the same numbers.
-- Trained weights (main model, `finetune_aug1_seed0.pt`): TODO add Google Drive link.
+- Trained weights (main model, `finetune_aug1_seed0.pt`): https://drive.google.com/file/d/1wv1aW_ojqs9lYSsH5MmtTMlA2bFA_h7W/view?usp=sharing
 
 ## Files
 
